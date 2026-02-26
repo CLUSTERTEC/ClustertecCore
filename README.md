@@ -2,7 +2,7 @@
 
 ## Visao geral
 
-ClustertecCore e uma biblioteca compilada (binario pre-compilado + header) responsavel por gerenciar a comunicacao de um dispositivo IoT com a plataforma Clustertec. Internamente cuida gerencia o protocolo utilizado pela Clustertec, com publicacao periodica de telemetria, recepcao e aplicacao de configuracoes remotas, persistencia de estado em memoria retentiva e disparo de atualizacoes de firmware (OTA).
+ClustertecCore e uma biblioteca compilada (binario pre-compilado + header) responsavel por gerenciar a comunicacao de um dispositivo IoT com a plataforma Clustertec. Internamente gerencia o protocolo utilizado pela Clustertec, com publicação periodica de telemetria, recepção e aplicação de configuraçoes remotas, persistencia de estado em memoria retentiva e disparo de atualizacoes de firmware (OTA).
 
 Por ser distribuida como binario, a biblioteca nao implementa nenhuma camada de transporte. Toda comunicacao com hardware, rede e armazenamento e feita por meio de ponteiros de funcao fornecidos pelo firmware integrador. A interface publica esta inteiramente descrita em `ClustertecCore.h`.
 
